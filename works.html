@@ -4,7 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>事例｜Bulota(ブロータ)</title>
-<meta name="description" content="Bulotaの事例。土木・外構、製造業、ネットショップ、食品卸、小売店、運送で、手作業の打ち直しを減らした仕組み。">
+<meta name="description" content="Bulotaの事例。土木・外構、運送、金属加工、ネットショップ、小売店、食品卸で、手作業の打ち直しを減らした仕組み。業種・規模・費用・運用開始までの期間を掲載。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="事例｜Bulota(ブロータ)">
+<meta property="og:url" content="https://bulota.jp/works.html">
+<meta property="og:image" content="https://bulota.jp/assets/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon_clean.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +24,9 @@
     <nav class="nav" aria-label="メニュー">
       <a href="works.html" aria-current="page">事例</a>
       <a href="index.html#price">料金</a>
+      <a href="index.html#faq">よくある質問</a>
       <a href="about.html">事業者情報</a>
-      <a class="nav-cta" href="index.html#contact">お問い合わせ</a>
+      <a class="nav-cta" href="index.html#contact">無料で相談</a>
     </nav>
   </div>
 </header>
@@ -35,99 +41,157 @@
 
   <section class="section">
     <div class="wrap narrow">
-      <p class="notice">社名は出していません。数字はお客様からの聞き取りによるものです。お客様の声は、ご本人に確認のうえ載せています。</p>
+      <p class="notice">社名は出していません。減った時間はお客様からの聞き取り、費用は仕組みづくりにいただいた金額の幅(税込)です。開業(2026年11月)の前に、個人として受けた仕事も含みます。</p>
+
+      <div class="works-flow">
+        <h2>どの事例も、この流れで進めました</h2>
+        <p class="section-note">金額は作る前にお見積書でお渡しし、お見積書にない追加のご要望は、その都度先に金額をお伝えします。</p>
+        <ol class="steps">
+          <li>作業の聞き取り<span class="step-sub">いまのやり方を見せていただく</span></li>
+          <li>仕組みづくり</li>
+          <li>使い方の説明<span class="step-sub">手順書をお渡し</span></li>
+          <li>運用後の修正<span class="step-sub">お問い合わせにも対応</span></li>
+        </ol>
+      </div>
 
       <article class="case-detail" id="case1">
-        <h2>事例1 土木・外構(東京都内)</h2>
-        <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>現場の紙の日報や、LINE・電話での報告を事務所で打ち直し、集計して請求・原価の表に写していた。見積書も毎回手で作っていた</dd>
-          <dt>作ったもの</dt>
-          <dd>スマホから入れる日報フォームと自動集計、月ごとの請求用データの作成、見積書の自動作成、日報の出し忘れ通知(GAS・Python)</dd>
-          <dt>結果</dt>
-          <dd>手入力が1日5時間から30分に</dd>
-          <dt>会社・期間</dt>
-          <dd>従業員21〜50人。2026年春〜夏の約3か月で導入し、今も使われています</dd>
-          <dt>お客様の声</dt>
-          <dd>「本当に楽になった」</dd>
+        <p class="case-meta">土木・外構｜従業員21〜50人｜東京都内</p>
+        <h2>現場の日報と見積書づくりを自動化</h2>
+        <div class="case-result">
+          <span class="case-result-label">事務所での手入力(1日あたり)</span>
+          <p class="case-figure">5時間<span class="to">から</span>30分</p>
+        </div>
+        <dl class="case-facts">
+          <div><dt>費用</dt><dd>30万円以上</dd></div>
+          <div><dt>相談から運用開始まで</dt><dd>約2か月<br><span class="small">すべて完成まで約3か月</span></dd></div>
+          <div><dt>時期・今</dt><dd>2026年春〜夏<br><span class="small">今も使われています</span></dd></div>
         </dl>
+        <dl class="case-dl">
+          <dt>導入前</dt>
+          <dd>現場から紙の日報やLINE・電話で届く報告を、事務所でExcelに打ち直していました。そこから人工(人数×日数)や材料を数えて請求・原価の表に写し、見積書も単価表を見ながら毎回手で作っていました。</dd>
+          <dt>作ったもの</dt>
+          <dd><ul class="case-list"><li>スマホから入れる日報フォームと、スプレッドシートへの自動集計</li><li>月ごとの人工・材料の集計と請求用データの作成</li><li>品目・数量を入れると見積書ができる仕組み</li><li>日報の出し忘れの通知</li></ul><span class="small">使った技術: GAS・Python</span></dd>
+          <dt>進め方</dt>
+          <dd>まず日報フォームと自動集計を約2か月で使い始めていただき、そのあと見積書や請求用データを足していきました。</dd>
+        </dl>
+        <p class="case-voice">導入後、お客様から、作業が本当に楽になったというお声をいただきました。</p>
       </article>
 
       <article class="case-detail" id="case2">
-        <h2>事例2 製造業</h2>
+        <p class="case-meta">運送｜従業員21〜50人｜神奈川県内</p>
+        <h2>運転日報の集計と配車表づくりを自動化</h2>
+        <div class="case-result">
+          <span class="case-result-label">日報の集計と配車表づくり(1日あたり)</span>
+          <p class="case-figure">3時間<span class="to">から</span>1時間</p>
+        </div>
+        <dl class="case-facts">
+          <div><dt>費用</dt><dd>30万円以上</dd></div>
+          <div><dt>相談から運用開始まで</dt><dd>約1か月</dd></div>
+          <div><dt>時期・今</dt><dd>2025年<br><span class="small">今も使われています</span></dd></div>
+        </dl>
         <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>注文や生産指示をExcelに打ち直し、在庫・材料の数を複数の表に写し、いくつものExcelから帳票を作っていた</dd>
+          <dt>導入前</dt>
+          <dd>運転日報や運行記録を手で打ち直し、配車表も毎回手で作っていました。</dd>
           <dt>作ったもの</dt>
-          <dd>転記・集計と、帳票・指示書づくりを自動化するプログラム。ばらばらのExcelを1つにまとめる処理と、社内用の小さな操作画面(Python・Java)</dd>
-          <dt>結果</dt>
-          <dd>手入力が1日2時間から15分に</dd>
-          <dt>期間</dt>
-          <dd>2025年冬の約2か月で導入し、今も使われています</dd>
-          <dt>お客様の声</dt>
-          <dd>「本当に楽になったし、便利」</dd>
+          <dd><ul class="case-list"><li>運行記録のデータを変換して取り込む仕組み</li><li>運転日報を集計表に自動でまとめる仕組み</li><li>配車表のひな形を自動で作る仕組み</li></ul></dd>
         </dl>
       </article>
 
       <article class="case-detail" id="case3">
-        <h2>事例3 ネットショップ(受注の転記)</h2>
+        <p class="case-meta">ネットショップ｜従業員6〜20人｜東京都内</p>
+        <h2>受注データの転記を自動化</h2>
+        <div class="case-result">
+          <span class="case-result-label">注文の手入力(1日あたり)</span>
+          <p class="case-figure">3時間<span class="to">から</span>30分<small>月に約50時間の削減</small></p>
+        </div>
+        <dl class="case-facts">
+          <div><dt>費用</dt><dd>30万円以上</dd></div>
+          <div><dt>相談から運用開始まで</dt><dd>約2か月</dd></div>
+          <div><dt>時期・今</dt><dd>2026年春<br><span class="small">今も使われています</span></dd></div>
+        </dl>
         <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>注文を管理画面から表へ手で写していた</dd>
+          <dt>導入前</dt>
+          <dd>注文を管理画面から表へ手で写していました。</dd>
           <dt>作ったもの</dt>
-          <dd>受注の転記を自動化する仕組み</dd>
-          <dt>結果</dt>
-          <dd>手入力が1日3時間から30分に(月約50時間の削減)</dd>
+          <dd>受注データを表へ自動で転記する仕組み</dd>
         </dl>
       </article>
 
       <article class="case-detail" id="case4">
-        <h2>事例4 食品卸(神奈川県内、導入中)</h2>
-        <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>取引先からのFAX・電話の注文を打ち直していた</dd>
-          <dt>作っているもの</dt>
-          <dd>Web発注と、FAX・電話注文の入力を1つの台帳にまとめ、会計ソフトへ取り込む受発注の仕組み</dd>
-          <dt>状況</dt>
-          <dd>現場と並走して導入中。2026年12月に納品予定。数字は納品後に掲載します</dd>
+        <p class="case-meta">金属加工・部品の製造｜従業員21〜50人｜神奈川県内</p>
+        <h2>受注・在庫のExcel転記と帳票づくりを自動化</h2>
+        <div class="case-result">
+          <span class="case-result-label">Excelへの手入力(1日あたり)</span>
+          <p class="case-figure">2時間<span class="to">から</span>15分</p>
+        </div>
+        <dl class="case-facts">
+          <div><dt>費用</dt><dd>10万〜30万円</dd></div>
+          <div><dt>相談から運用開始まで</dt><dd>約2か月</dd></div>
+          <div><dt>時期・今</dt><dd>2025年冬<br><span class="small">今も使われています</span></dd></div>
         </dl>
+        <dl class="case-dl">
+          <dt>導入前</dt>
+          <dd>注文書やメールを見て、受注や生産指示をExcelに入力していました。在庫・材料の数は複数の表に写し、帳票はいくつものExcelからコピーして作っていました。</dd>
+          <dt>作ったもの</dt>
+          <dd><ul class="case-list"><li>Excelへの転記と集計を自動で行うプログラム</li><li>帳票・指示書の自動作成</li><li>ばらばらのExcelを1つにまとめる処理</li><li>社内用の入力・操作画面</li></ul><span class="small">使った技術: Python・Java</span></dd>
+        </dl>
+        <p class="case-voice">導入後、お客様から、作業が楽になり便利になったというお声をいただきました。</p>
       </article>
 
       <article class="case-detail" id="case5">
-        <h2>事例5 ネットショップ(集計・書類づくり)</h2>
+        <p class="case-meta">ネットショップ｜従業員6〜20人｜神奈川県内</p>
+        <h2>問い合わせ・注文の整理と集計を自動化</h2>
+        <div class="case-result">
+          <span class="case-result-label">整理と集計の作業(1回あたり)</span>
+          <p class="case-figure">1時間<span class="to">から</span>20分</p>
+        </div>
+        <dl class="case-facts">
+          <div><dt>費用</dt><dd>10万〜30万円</dd></div>
+          <div><dt>相談から運用開始まで</dt><dd>約1か月</dd></div>
+          <div><dt>時期・今</dt><dd>2025年<br><span class="small">今も使われています</span></dd></div>
+        </dl>
         <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>注文・問い合わせの転記、売上・在庫の集計、請求書・領収書づくりを手で行っていた</dd>
+          <dt>導入前</dt>
+          <dd>注文や問い合わせを表に転記し、売上・在庫を集計し、請求書・領収書も手で作っていました。</dd>
           <dt>作ったもの</dt>
-          <dd>スプレッドシートの自動化(GAS)、データの形を整える変換ツール、AIを使った自動化</dd>
-          <dt>結果</dt>
-          <dd>作業1回あたり1時間から20分に</dd>
-          <dt>期間</dt>
-          <dd>2025年に導入し、今も使われています</dd>
+          <dd><ul class="case-list"><li>問い合わせメールの内容をAIで読み取って表に整理する仕組み</li><li>注文データをAIで分類・チェックする仕組み</li><li>スプレッドシートの自動化(GAS)</li><li>CSV・Excelの形をそろえる変換ツール</li></ul></dd>
         </dl>
       </article>
 
       <article class="case-detail" id="case6">
-        <h2>事例6 小売店</h2>
+        <p class="case-meta">小売店｜従業員5人以下｜東京都内</p>
+        <h2>ばらばらの予約を顧客台帳に自動でまとめる</h2>
+        <div class="case-result">
+          <span class="case-result-label">予約・顧客情報の入力(1回あたり)</span>
+          <p class="case-figure">1時間<span class="to">から</span>30分</p>
+        </div>
+        <dl class="case-facts">
+          <div><dt>費用</dt><dd>5万〜10万円</dd></div>
+          <div><dt>相談から運用開始まで</dt><dd>2〜3週間</dd></div>
+          <div><dt>時期・今</dt><dd>2026年<br><span class="small">今も使われています</span></dd></div>
+        </dl>
         <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>予約や顧客の情報を手で入力していた</dd>
+          <dt>導入前</dt>
+          <dd>電話・LINE・予約サイトなどから入る予約や顧客の情報を、台帳に手で入力していました。</dd>
           <dt>作ったもの</dt>
-          <dd>データを整理・変換するツール</dd>
-          <dt>状況</dt>
-          <dd>2026年に納品し、今も使われています</dd>
+          <dd><ul class="case-list"><li>予約を顧客台帳に自動で取り込む仕組み</li><li>ばらばらの予約を1つの一覧にまとめる処理</li><li>顧客情報の重複や表記のゆれを整える処理</li></ul></dd>
         </dl>
       </article>
 
       <article class="case-detail" id="case7">
-        <h2>事例7 運送</h2>
+        <p class="case-meta">食品卸｜神奈川県内</p>
+        <h2>FAX・電話・Webの注文を1つの台帳に</h2>
+        <div class="case-result">
+          <span class="case-result-label">状況</span>
+          <p class="case-figure">導入中<small>2026年12月に納品予定。数字は納品後に掲載します</small></p>
+        </div>
         <dl class="case-dl">
-          <dt>困りごと</dt>
-          <dd>運転日報・運行記録を打ち直し、配車表も手で作っていた</dd>
-          <dt>作ったもの</dt>
-          <dd>データを整理・変換するツール</dd>
-          <dt>状況</dt>
-          <dd>2025年に納品し、今も使われています</dd>
+          <dt>導入前</dt>
+          <dd>取引先からのFAX・電話の注文を打ち直していました。</dd>
+          <dt>作っているもの</dt>
+          <dd>Web発注と、FAX・電話注文の入力を1つの台帳にまとめ、会計ソフトへ取り込む受発注の仕組み</dd>
+          <dt>進め方</dt>
+          <dd>現場と並走して導入を進めています。</dd>
         </dl>
       </article>
     </div>
@@ -135,8 +199,8 @@
 
   <section class="cta-band">
     <div class="wrap narrow">
-      <p>同じような手作業がありましたら、15分のヒアリングでお聞かせください。</p>
-      <a class="btn" href="https://calendar.app.google/y7xiTypHqks6vrFv9" target="_blank" rel="noopener">15分のヒアリングを予約する</a>
+      <p>同じような手作業がありましたら、15分のヒアリングでお聞かせください。自動化できそうか、だいたいの金額をお伝えします(無料)。</p>
+      <a class="btn" href="https://calendar.app.google/y7xiTypHqks6vrFv9" target="_blank" rel="noopener">15分の無料ヒアリングを予約する</a>
     </div>
   </section>
 
@@ -156,6 +220,7 @@
       <nav class="footer-nav" aria-label="フッターメニュー">
         <a href="works.html">事例</a>
         <a href="index.html#price">料金</a>
+        <a href="index.html#faq">よくある質問</a>
         <a href="about.html">事業者情報</a>
         <a href="index.html#contact">お問い合わせ</a>
         <a href="privacy.html">プライバシーポリシー</a>
@@ -164,6 +229,11 @@
     <p class="footer-meta">最終更新: 2026年12月　&copy; 2026 Bulota</p>
   </div>
 </footer>
+
+<div class="mobile-cta" aria-label="ご相談">
+  <a class="btn" href="https://calendar.app.google/y7xiTypHqks6vrFv9" target="_blank" rel="noopener">15分の無料ヒアリングを予約</a>
+  <a class="mobile-tel" href="tel:070-9132-8350">電話</a>
+</div>
 
 </body>
 </html>

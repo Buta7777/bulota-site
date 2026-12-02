@@ -1,5 +1,6 @@
-/* Bulota — 共通スタイル(2026-11-27 見た目を作り直し)
+/* Bulota — 共通スタイル(2026-11-27 見た目を作り直し、2026-12-02 トップの構成を変更)
    方針: 墨紺と白。朱色は「結果の数字」と「済の印」にだけ使う。
+   イラストは素材を使わず、同じ色でSVGを自作する。
    帳票(伝票・見積書)の罫線を、区切りと表の形に使う。
    本文はスマホで17px、PCで18px。動きは入れない。 */
 
@@ -98,6 +99,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-figure { margin: 0; }
 .hero-figure svg { display: block; width: 100%; }
 .hero-figure figcaption { font-size: 12px; color: #9fb0c3; margin-top: 8px; text-align: right; }
+.hero-eyebrow { font-size: 14px; color: #b9c7d6; letter-spacing: 0.08em; margin-bottom: 14px; font-weight: 700; }
+.hero-lead strong { color: var(--white); }
+.hero-proof { margin-top: 22px; display: inline-block; border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.06); padding: 12px 18px; font-weight: 700; line-height: 1.6; }
+.hero-proof span { display: block; font-size: 12px; font-weight: 400; color: #b9c7d6; letter-spacing: 0.04em; }
+.hero-note { margin-top: 16px; font-size: 13px; color: #b9c7d6; }
 @media (min-width: 900px) {
   .hero-inner { grid-template-columns: 1.05fr 0.95fr; gap: 48px; padding-top: 84px; padding-bottom: 84px; }
 }
@@ -160,6 +166,22 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .case-dl dt:first-of-type, .case-dl dt:first-of-type + dd { border-top: 0; padding-top: 0; }
 }
 .notice { background: var(--paper); border-left: 4px solid var(--ink); padding: 14px 18px; font-size: 0.9em; margin-bottom: 30px; }
+/* 事例ページ: 会社の情報・数字・期間と費用 */
+.case-meta { font-size: 13px; color: var(--text-sub); margin-bottom: 6px; letter-spacing: 0.02em; }
+.case-detail .case-result { border-top: 0; padding-top: 0; margin-bottom: 18px; }
+.case-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; background: var(--paper); padding: 16px 18px; margin: 0 0 22px; }
+.case-facts dt { font-size: 12px; color: var(--text-sub); }
+.case-facts dd { margin: 2px 0 0; font-weight: 700; color: var(--ink); line-height: 1.5; }
+.case-facts .wide { grid-column: 1 / -1; }
+@media (min-width: 700px) { .case-facts { grid-template-columns: repeat(3, 1fr); } }
+.case-voice { margin-top: 18px; padding: 14px 18px; border-left: 3px solid var(--line); color: var(--text); font-size: 0.95em; }
+.case-list li { padding-left: 1.1em; position: relative; line-height: 1.7; }
+.case-list li + li { margin-top: 4px; }
+.case-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; background: var(--ink); }
+.case-list + .small { display: block; margin-top: 8px; }
+.works-flow { margin: 6px 0 40px; }
+.works-flow h2 { font-size: 1.15em; color: var(--ink); margin-bottom: 18px; }
+.works-flow .section-note { margin-top: 0; margin-bottom: 22px; }
 
 /* ---------- 料金(見積書の形) ---------- */
 .ledger { width: 100%; border-collapse: collapse; background: var(--white); border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); }
@@ -229,6 +251,64 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .contact-grid { grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: start; }
 }
 
+
+/* ---------- よく聞かれる3つのこと ---------- */
+.concerns .section-title { margin-bottom: 30px; }
+.concern-grid { display: grid; gap: 18px; }
+.concern-card { border: 1px solid var(--line); border-top: 4px solid var(--ink); padding: 24px 22px; display: grid; gap: 10px; align-content: start; background: var(--white); }
+.concern-card svg { width: 56px; height: 56px; }
+.concern-q { font-size: 1.2em; color: var(--ink); }
+.concern-a { font-size: 0.96em; }
+.concern-a strong { color: var(--ink); }
+.concern-link { font-weight: 700; font-size: 0.92em; }
+@media (min-width: 900px) { .concern-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+.sp { display: inline; }
+@media (min-width: 700px) { .sp { display: none; } }
+
+/* ---------- 節の途中の呼びかけ ---------- */
+.inline-cta { margin-top: 30px; padding: 22px; background: var(--white); border: 1px solid var(--line); }
+.inline-cta p { font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+
+/* ---------- トップの事例(3件) ---------- */
+#works .section-title { margin-bottom: 0; }
+#works .section-note { margin-bottom: 28px; }
+@media (min-width: 1000px) { .cases-3 { grid-template-columns: repeat(3, 1fr); } }
+.case-cost { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.86em; color: var(--ink); font-weight: 700; background: var(--paper); padding: 10px 14px; }
+.ledger th .note { font-weight: 400; }
+
+/* ---------- よくある質問 ---------- */
+.faq { border-top: 2px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--line); background: var(--white); }
+.faq summary { cursor: pointer; list-style: none; position: relative; padding: 18px 44px 18px 52px; font-weight: 700; color: var(--ink); line-height: 1.6; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "Q"; position: absolute; left: 14px; top: 16px; width: 26px; height: 26px; display: grid; place-items: center; background: var(--ink); color: var(--white); font-size: 14px; border-radius: 2px; }
+.faq summary::after { content: "+"; position: absolute; right: 16px; top: 14px; font-size: 22px; color: var(--ink); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 20px 20px 52px; margin: 0; }
+
+/* ---------- 代表の補足 ---------- */
+.profile-facts { margin: 18px 0 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.profile-facts div { display: grid; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.profile-facts dt { font-size: 13px; color: var(--text-sub); }
+.profile-facts dd { margin: 0; }
+@media (min-width: 700px) { .profile-facts div { grid-template-columns: 7em 1fr; gap: 16px; } }
+
+/* ---------- 予約の節のイラストと流れ ---------- */
+.contact-illust { display: block; width: 100%; max-width: 300px; margin: 22px 0 6px; }
+.contact-steps { margin-top: 14px; counter-reset: cs; display: grid; gap: 8px; }
+.contact-steps li { counter-increment: cs; position: relative; padding-left: 34px; color: #dbe4ee; line-height: 1.6; }
+.contact-steps li::before { content: counter(cs); position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%; background: var(--white); color: var(--ink); font-size: 13px; font-weight: 700; display: grid; place-items: center; }
+
+/* ---------- スマホの下に固定する予約ボタン ---------- */
+.mobile-cta { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,0.97); border-top: 1px solid var(--line); }
+.mobile-cta .btn { flex: 1; text-align: center; padding: 12px 10px; font-size: 15px; }
+.mobile-tel { display: grid; place-items: center; min-width: 72px; border: 2px solid var(--ink); border-radius: 4px; color: var(--ink); font-weight: 700; text-decoration: none; font-size: 15px; }
+body { padding-bottom: 72px; }
+@media (min-width: 900px) { .mobile-cta { display: none; } body { padding-bottom: 0; } }
+/* スマホでは下の固定ボタンがあるので、ヘッダーの「無料で相談」は隠す */
+@media (max-width: 899px) { .nav .nav-cta { display: none; } }
+@media print { .mobile-cta { display: none; } }
+
 /* ---------- 下層ページの見出し帯 ---------- */
 .page-head {
   background-color: var(--ink);
@@ -269,3 +349,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 700px) { .footer-grid { grid-template-columns: 1fr auto; gap: 60px; } .footer-nav { grid-template-columns: repeat(2, auto); gap: 8px 40px; } }
 
 @media print { .hero, .contact, .page-head, .footer { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+.policy-list li { padding-left: 1.2em; position: relative; line-height: 1.8; margin-top: 4px; }
+.policy-list li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 7px; height: 7px; background: var(--ink); }
+.policy-list + p { margin-top: 8px; }
